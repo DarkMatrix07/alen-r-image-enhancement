@@ -1,0 +1,5 @@
+﻿dicm_01.jpg - Zero-DCE DICM/27.jpg - https://github.com/Li-Chongyi/Zero-DCE/tree/master/Zero-DCE_code/data/test_data/DICM
+dicm_02.jpg - Zero-DCE DICM/18.jpg - https://github.com/Li-Chongyi/Zero-DCE/tree/master/Zero-DCE_code/data/test_data/DICM
+dicm_03.jpg - Zero-DCE DICM/12.jpg - https://github.com/Li-Chongyi/Zero-DCE/tree/master/Zero-DCE_code/data/test_data/DICM
+dicm_04.jpg - Zero-DCE DICM/14.jpg - https://github.com/Li-Chongyi/Zero-DCE/tree/master/Zero-DCE_code/data/test_data/DICM
+dicm_05.jpg - Zero-DCE DICM/08.jpg - https://github.com/Li-Chongyi/Zero-DCE/tree/master/Zero-DCE_code/data/test_data/DICM

@@ -1,0 +1,10 @@
+opencv-python
+numpy
+Pillow
+tqdm
+natsort
+scikit-image
+torch
+torchvision
+einops
+thop

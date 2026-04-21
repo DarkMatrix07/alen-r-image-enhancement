@@ -1,0 +1,12 @@
+﻿Base paper selected for implementation:
+
+Title: ALEN: a dual-approach for uniform and non-uniform low-light image enhancement
+Publisher: Springer Nature
+Journal: Multimedia Systems
+Publication date: 13 May 2025
+Volume/Article: Volume 31, article number 248 (2025)
+DOI: 10.1007/s00530-025-01812-7
+Official Springer page: https://link.springer.com/article/10.1007/s00530-025-01812-7
+Code repository: https://github.com/xingyumex/ALEN
+
+Note: The Springer full PDF is subscription-gated from this environment. The included PDF copy is the public author preprint from arXiv (2407.19708), while the journal metadata above verifies the 2025 Springer journal publication.

@@ -1,0 +1,6 @@
+image,input_brightness,input_contrast,input_entropy,input_sharpness,input_noise_estimate,alen_brightness,alen_contrast,alen_entropy,alen_sharpness,alen_noise_estimate,alen_r_brightness,alen_r_contrast,alen_r_entropy,alen_r_sharpness,alen_r_noise_estimate
+dicm_01.jpg,4.73,13.85,3.581,118.97,3.15,34.18,33.44,6.013,236.56,4.57,44.8,37.08,6.308,249.72,4.72
+dicm_02.jpg,5.85,18.56,3.012,744.09,7.13,28.83,47.95,4.869,1362.26,10.75,36.35,50.14,4.889,1389.68,11.06
+dicm_03.jpg,6.53,14.08,3.461,84.26,2.71,36.96,49.73,5.54,727.9,8.35,46.08,52.46,5.759,857.79,9.05
+dicm_04.jpg,11.91,24.99,4.066,201.84,4.29,49.39,67.46,5.775,893.59,9.3,56.98,67.99,5.93,970.62,9.65
+dicm_05.jpg,13.56,30.59,4.49,2597.0,13.22,24.48,41.19,4.25,2976.2,14.3,32.65,49.65,4.725,4272.41,17.08

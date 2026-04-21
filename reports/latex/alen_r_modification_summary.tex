@@ -1,0 +1,56 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.62in]{geometry}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{parskip}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*,itemsep=1pt,topsep=2pt}
+\setlist[enumerate]{leftmargin=*,itemsep=1pt,topsep=2pt}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+{\Large \textbf{ALEN-R: Post-Processing Refinement for Adaptive Low-Light Image Enhancement}}\\
+\vspace{3pt}
+\textbf{Author:} V Lakshmi Srikanth Chowdary (24BCE7021) \quad
+\textbf{Faculty:} Srinivas Kankanala
+\end{center}
+
+\textbf{Base paper.}
+The selected base paper is \textit{ALEN: a dual-approach for uniform and non-uniform low-light image enhancement}, published in \textit{Multimedia Systems}, Springer, in 2025. The official ALEN source code is used as the baseline implementation.
+
+\textbf{Baseline method.}
+ALEN classifies the illumination condition and routes the image through local or global enhancement. It also applies a color enhancement network and fuses luminance/color outputs to produce the final enhanced image.
+
+\textbf{Proposed modification.}
+The modified method, ALEN-R, keeps the trained ALEN architecture and weights unchanged. It adds a lightweight refinement stage after the ALEN output, so the baseline remains a direct implementation of the paper and the modification remains easy to isolate.
+
+\begin{enumerate}
+\item Adaptive gamma lift brightens very dark regions without aggressively changing already brighter regions.
+\item Conservative LAB-space CLAHE improves local contrast while limiting over-enhancement.
+\item Noise-aware non-local means denoising is applied using a residual-based noise estimate.
+\item Mild sharpening restores visible edge detail after denoising.
+\end{enumerate}
+
+\textbf{Code difference.}
+The baseline code is in \texttt{Base\_Code/ALEN\_original/inference.py}. The modified code is in \texttt{Modified\_Code/alen\_r\_refinement.py}. The modified script reads the input images and ALEN outputs, writes ALEN-R outputs, creates comparison panels, and saves metrics in \texttt{Results/comparisons/alen\_r\_metrics.csv}.
+
+\textbf{Result summary.}
+The comparison panels show original input, ALEN baseline output, and ALEN-R modified output. Across the five selected DICM test images, ALEN-R increases mean brightness and contrast compared with the baseline outputs while preserving the base model's overall enhancement style.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Image & ALEN brightness & ALEN-R brightness & ALEN contrast & ALEN-R contrast \\
+\midrule
+dicm\_01 & 34.18 & 44.80 & 33.44 & 37.08 \\
+dicm\_02 & 28.83 & 36.35 & 47.95 & 50.14 \\
+dicm\_03 & 36.96 & 46.08 & 49.73 & 52.46 \\
+dicm\_04 & 49.39 & 56.98 & 67.46 & 67.99 \\
+dicm\_05 & 24.48 & 32.65 & 41.19 & 49.65 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}
